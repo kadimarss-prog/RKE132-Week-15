@@ -26,4 +26,4 @@ name_input.grid(row=2, column=0, pady=10)
 greet_button = tk.Button(root, text="Greet me", command=greet_user)
 greet_button.grid(row=3, column=0, pady=10)
 
-root.mainloop
+root.mainloop()
